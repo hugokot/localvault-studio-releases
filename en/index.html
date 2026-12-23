@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LocalVault Studio: video, photo and speech tools that run on your PC</title>
+<meta name="description" content="A Windows app that compresses video, removes backgrounds, turns speech into text and makes product photos. Your files are never uploaded. Pay once, no subscription.">
+<link rel="canonical" href="https://hugokot.github.io/localvault-studio-releases/en/">
+<link rel="alternate" hreflang="ru" href="https://hugokot.github.io/localvault-studio-releases/"><link rel="alternate" hreflang="en" href="https://hugokot.github.io/localvault-studio-releases/en/"><link rel="alternate" hreflang="x-default" href="https://hugokot.github.io/localvault-studio-releases/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="LocalVault Studio: video, photo and speech tools that run on your PC"><meta property="og:description" content="A Windows app that compresses video, removes backgrounds, turns speech into text and makes product photos. Your files are never uploaded. Pay once, no subscription.">
+<meta property="og:image" content="https://hugokot.github.io/localvault-studio-releases/media/og-en.jpg"><meta property="og:url" content="https://hugokot.github.io/localvault-studio-releases/en/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4b2fe0">
+<link rel="icon" href="../media/icon.png">
+<link rel="preload" href="../fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="../en/"><img src="../media/icon.png" alt="" width="34" height="34">LocalVault Studio</a>
+  <nav aria-label="Sections"><a href="#demo">Video</a><a href="#tools">Features</a><a href="#price">Price</a><a href="#faq">Questions</a></nav>
+  <a class="lang" href="../" hreflang="ru">Русский</a>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="stage" id="stage">
+    <img class="cut" src="../media/mug-cut.webp" alt="" width="2560" height="1440" fetchpriority="high">
+    <img class="photo" src="../media/mug-photo.webp" alt="An orange mug on a desk. Left of the line the background is removed, right of it is the original photo" width="2560" height="1440" fetchpriority="high">
+    <div class="knob"><input id="split" type="range" min="0" max="100" step="0.1" value="50" aria-label="Compare: with and without the background"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+  </div>
+  <div class="pitch">
+    <h1>Video, photo and speech. Nothing gets uploaded</h1>
+    <p>LocalVault Studio removes backgrounds, compresses video and writes down conversations right on your computer. Drag the line: this is how the app cut out the mug.</p>
+    <div class="buttons"><a class="button light" href="https://github.com/hugokot/localvault-studio-releases/releases/download/v0.5.0/LocalVault-Studio_0.5.0_x64-setup.exe">Download free</a><a class="button line" href="https://t.me/LocalVaultStudioBot?start=buy">Buy in Telegram</a></div>
+    <small>Windows 10 and 11, 89 MB. Pro is 500 Telegram Stars, paid once. No subscription.</small>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="text"><h2>See how it works</h2><p>Drop a file, pick an action, take the result. The app in this video was recorded from the screen.</p></div>
+  <video controls playsinline preload="none" poster="../media/demo-en.webp" src="../media/demo-en.mp4"><track kind="captions" srclang="en" label="English captions" src="../media/demo-en.vtt"></video>
+</section>
+
+<section class="cards" id="features">
+  <div class="text"><h2>A photo from your desk becomes a product picture</h2><p>The app cuts the item out, puts it on white, adds a shadow and saves the sizes that marketplaces and classifieds ask for. Works on a whole batch of photos.</p></div>
+  <div class="prints">
+    <figure><img src="../media/card-3x4.webp" alt="Product picture: the mug on a white background" width="600" height="800" loading="lazy"><figcaption>3:4 for a product page</figcaption></figure>
+    <figure><img src="../media/card-1x1.webp" alt="" width="800" height="800" loading="lazy"><figcaption>1:1 for a catalogue</figcaption></figure>
+    <figure><img src="../media/card-4x3.webp" alt="" width="800" height="600" loading="lazy"><figcaption>4:3 for an ad</figcaption></figure>
+  </div>
+</section>
+
+<section class="reel">
+  <div class="text"><h2>A wide clip becomes a vertical one, with subtitles</h2><p>For Reels, Shorts, TikTok and stories. Speech is recognised on your computer, and words light up as they are spoken.</p><ul class="plain"><li>9:16 with blurred sides or a crop</li><li>Outlined, on a plate or lit word by word</li><li>Music gets quieter while you talk</li><li>Silences are cut out for you</li></ul></div>
+  <div class="screens">
+    <figure><video class="wide" src="../media/wide.mp4" poster="../media/wide.webp" muted loop playsinline preload="none" data-loop aria-label="Before"></video><figcaption>Before</figcaption></figure>
+    <figure><video class="tall" src="../media/tall-en.mp4" poster="../media/tall-en.webp" muted loop playsinline preload="none" data-loop aria-label="After"></video><figcaption>After</figcaption></figure>
+  </div>
+</section>
+
+<section class="talk">
+  <div class="text"><h2>A conversation becomes text, and you can see who said what</h2><p>Interviews, lectures, meetings and voice messages. Play the recording and check it against what the app wrote. The voices in this example are synthetic.</p>
+    <button class="play" type="button" id="listen" data-src="../media/talk-en.mp3" data-stop="Stop">Play the recording</button></div>
+  <ol id="lines"><li data-at="0"><b>Speaker 1</b><span>Good afternoon. Tell us how your workshop started.</span><time>0:00</time></li><li data-at="4.31"><b>Speaker 2</b><span>With one mug. I made it for my sister, and then her friends asked for ten more.</span><time>0:04</time></li><li data-at="10.3"><b>Speaker 1</b><span>And when did you understand that it was a real job?</span><time>0:10</time></li><li data-at="13.22"><b>Speaker 2</b><span>When we ran out of space in the kitchen. We rented a small room and bought a big oven.</span><time>0:13</time></li><li data-at="18.88"><b>Speaker 1</b><span>How many mugs do you make now?</span><time>0:18</time></li><li data-at="21.25"><b>Speaker 2</b><span>About two hundred a month. We paint every one by hand, so no two are the same.</span><time>0:21</time></li></ol>
+</section>
+
+<section class="weight">
+  <h2>The app compressed the files of this very site</h2>
+  <div class="bars"><div><span>The mug picture</span><b>7.5 → 0.09 MB</b><i class="was"></i><i style="--w:1.20%"></i></div><div><span>The demo video</span><b>18.4 → 10.4 MB</b><i class="was"></i><i style="--w:56.52%"></i></div><div><span>The recorded talk</span><b>2.4 → 0.27 MB</b><i class="was"></i><i style="--w:11.25%"></i></div></div>
+  <p class="note">The upper bar is the size before, the lower one after. Standard settings, hardly any visible difference.</p>
+</section>
+
+<section class="all" id="tools">
+  <h2>Everything the app does</h2>
+  <div class="columns"><div><h3>Video</h3><ul><li>Compress, also to a messenger's size limit</li><li>Convert, extract sound, make a GIF</li><li>Trim by frames</li><li>Rotate and flip</li><li>Split into parts</li><li>Save frames</li><li>Compare before and after</li><li class="pro">Join with transitions</li><li class="pro">Vertical 9:16</li><li class="pro">Remove silence</li><li class="pro">Music under a voice</li><li class="pro">Steady a shaky camera</li><li class="pro">Change speed</li><li class="pro">Watermark</li></ul></div><div><h3>Photos and documents</h3><ul><li>Remove the background</li><li>Compress and resize</li><li>iPhone photos (HEIC) to JPG</li><li>Text from a picture</li><li>Pictures to PDF</li><li>.ico icons</li><li>Remove location data</li><li class="pro">Product pictures</li><li class="pro">ID photos with a print sheet</li><li class="pro">Enlarge 2 and 4 times</li><li class="pro">Auto enhance</li><li class="pro">Collage</li><li class="pro">Slideshow with music</li><li class="pro">Shrink PDF</li><li class="pro">Find duplicate photos</li></ul></div><div><h3>Sound and speech</h3><ul><li>Speech to text, up to 10 minutes per file</li><li>SRT, VTT and ASS subtitles</li><li>Even out the volume</li><li>Trim and join recordings</li><li class="pro">Transcripts of any length</li><li class="pro">Who is speaking</li><li class="pro">Subtitles burned into the video</li><li class="pro">Many voice messages into one text</li><li class="pro">Search in transcripts</li><li class="pro">Short summary of a recording</li><li class="pro">Separate voice from music</li><li class="pro">Reduce noise</li></ul></div><div><h3>Everyday use</h3><ul><li>Actions in the Explorer right-click menu</li><li>File names by date taken</li><li>Up to 3 files at a time</li><li class="pro">Any number of files at a time</li><li class="pro">A folder that processes new files by itself</li><li class="pro">Text from any part of the screen</li><li class="pro">Compress and sort by month</li><li class="pro">Command line</li><li>Version for a USB stick</li></ul></div></div>
+  <p class="note"><span class="key"></span>Features with this mark are part of Pro. The rest is free.</p>
+</section>
+
+<section class="offline" id="privacy">
+  <svg class="cable" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M-40 214C160 214 190 96 370 96s190 118 330 104" fill="none" stroke="#1b1040" stroke-width="30"/><path d="M-40 206C160 206 190 88 370 88s190 118 330 104" fill="none" stroke="#5a45c9" stroke-width="7"/>
+    <g transform="translate(694 150)"><path d="M0 14h46v72H0z" fill="#1b1040"/><path d="M40 0h112a8 8 0 0 1 8 8v84a8 8 0 0 1-8 8H40z" fill="#f3f0ff"/><path d="M40 66h120v26a8 8 0 0 1-8 8H40z" fill="#cfc6f7"/><path d="M58-13h74l12 13H50z" fill="#cfc6f7"/><path d="M108 15h52v6h-52z" fill="#ff6a2b"/><path d="M108 26h52v6h-52z" fill="#ff6a2b"/><path d="M108 37h52v6h-52z" fill="#ff6a2b"/><path d="M108 48h52v6h-52z" fill="#ff6a2b"/><path d="M108 59h52v6h-52z" fill="#ff6a2b"/><path d="M108 70h52v6h-52z" fill="#ff6a2b"/><path d="M108 81h52v6h-52z" fill="#ff6a2b"/></g>
+    <g transform="translate(1000 88)"><rect width="620" height="224" rx="18" fill="#1b1040"/><rect width="620" height="30" rx="15" fill="#33226e"/><rect x="34" y="52" width="150" height="124" rx="6" fill="#0c0622"/><path d="M34 66h58v96H34z" fill="#1b1040"/><path d="M112 76h72v5h-72z" fill="#b98a2e"/><path d="M112 87h72v5h-72z" fill="#b98a2e"/><path d="M112 98h72v5h-72z" fill="#b98a2e"/><path d="M112 109h72v5h-72z" fill="#b98a2e"/><path d="M112 120h72v5h-72z" fill="#b98a2e"/><path d="M112 131h72v5h-72z" fill="#b98a2e"/><path d="M112 142h72v5h-72z" fill="#b98a2e"/><rect x="224" y="52" width="150" height="124" rx="6" fill="#0c0622"/><circle cx="52" cy="198" r="6" fill="#4a3a8a"/><circle cx="76" cy="198" r="6" fill="#4a3a8a"/></g>
+  </svg>
+  <div class="text"><h2>Pull the cable and it keeps working</h2><p>Everything runs on your own processor and graphics card. It is easy to check: go offline and compress a video or transcribe a recording.</p></div>
+  <div class="columns three"><div><h3>Files stay with you</h3><p>The app sends neither your files, nor their names, nor any usage statistics.</p></div><div><h3>When it needs the internet</h3><p>Once, to download the models for backgrounds and speech, and now and then to check for a new version.</p></div><div><h3>Originals are not changed</h3><p>The result is saved next to them as a separate file.</p></div></div>
+</section>
+
+<section class="price" id="price">
+  <h2>Pay once</h2>
+  <div class="plans">
+    <div class="free"><h3>Free</h3><p class="sum">$0</p><ul><li>Compress, convert, remove backgrounds</li><li>Video up to 1080p</li><li>Transcripts up to 10 minutes per file</li><li>Up to 3 files at a time</li></ul><a class="button dark" href="https://github.com/hugokot/localvault-studio-releases/releases/download/v0.5.0/LocalVault-Studio_0.5.0_x64-setup.exe">Download free</a></div>
+    <div class="full"><h3>Pro</h3><p class="sum">500 Stars</p><ul><li>Every feature from the list above</li><li>4K and above, files of any length</li><li>Any number of files at a time</li><li>Updates forever</li></ul><div class="buttons"><a class="button light" href="https://t.me/LocalVaultStudioBot?start=buy">Buy in Telegram</a><a class="button line" href="https://t.me/LocalVaultStudioBot?start=trial">Try it for 7 days</a></div></div>
+  </div>
+  <p class="note">Need it on several computers? Write to <a href="https://t.me/LocalVaultStudioBot">the bot</a> about a key for the whole team.</p>
+</section>
+
+
+<section class="faq" id="faq">
+  <h2>Questions</h2>
+  <div><details><summary>Why does Windows show a warning during installation?</summary><p>We have not bought a publisher certificate yet, so SmartScreen shows a blue window. Click “More info”, then “Run anyway”. Download the app only from this site, our bot or our releases page on GitHub.</p></details><details><summary>How do I pay and get a key?</summary><p>Open the bot in Telegram and pay with Stars. The bot sends the key right away. Paste it in the app under “License”. The key is checked without the internet.</p></details><details><summary>Can I get a refund?</summary><p>Yes, within 14 days of the purchase. Write to support through the bot. After a refund the key is revoked.</p></details><details><summary>What computer do I need?</summary><p>Windows 10 or 11, 64-bit. A graphics card makes it faster, but everything works without one, only slower.</p></details><details><summary>Is there a version for Mac or phones?</summary><p>Not yet, only Windows.</p></details><details><summary>Does the trial ask for a card?</summary><p>No. The bot gives you a free key for 7 days. When it ends, the app goes back to the free version.</p></details></div>
+</section>
+
+<section class="last">
+  <h2>Try it on your own file</h2>
+  <div class="buttons"><a class="button light" href="https://github.com/hugokot/localvault-studio-releases/releases/download/v0.5.0/LocalVault-Studio_0.5.0_x64-setup.exe">Download free</a><a class="button line" href="https://t.me/LocalVaultStudioBot?start=buy">Buy in Telegram</a></div>
+  <small>Windows 10 and 11, 89 MB. Pro is 500 Telegram Stars, paid once. No subscription.</small>
+  <img src="../media/mug-half.webp" alt="" loading="lazy" width="1200" height="700">
+</section>
+</main>
+<footer class="foot"><p>LocalVault Studio 0.5.0</p><nav aria-label="Links"><a href="https://t.me/LocalVaultStudioBot">Bot and support</a><a href="https://github.com/hugokot/localvault-studio-releases/releases/latest">All versions</a></nav><p>This site sets no cookies and collects no statistics. The mug is a 3D rendering; the app itself removed its background.</p></footer>
+<script src="../site.js"></script>
+</body>
+</html>
