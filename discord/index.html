@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сжать видео для Discord до 10 МБ, бесплатно и без загрузки в интернет</title>
+<meta name="description" content="Программа для Windows сама подбирает качество, чтобы видео прошло в Discord без Nitro. Ролик на 98,7 МБ стал весить 8,6 МБ. Файлы остаются на компьютере.">
+<link rel="canonical" href="https://hugokot.github.io/localvault-studio-releases/discord/">
+<meta property="og:type" content="website"><meta property="og:title" content="Видео не влезает в Discord?"><meta property="og:description" content="Программа для Windows сама подбирает качество, чтобы видео прошло в Discord без Nitro. Ролик на 98,7 МБ стал весить 8,6 МБ. Файлы остаются на компьютере.">
+<meta property="og:image" content="https://hugokot.github.io/localvault-studio-releases/media/discord-og.jpg"><meta property="og:url" content="https://hugokot.github.io/localvault-studio-releases/discord/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../media/icon.png">
+<link rel="preload" href="../fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../discord.css">
+<script>if(!/Windows NT/.test(navigator.userAgent))document.documentElement.classList.add("away")</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header><a class="brand" href="../"><img src="../media/icon.png" alt="" width="34" height="34">LocalVault Studio</a>
+<nav aria-label="Разделы"><a href="#check">Проверить файл</a><a href="#how">Как сжать</a><a href="#install">Установка</a></nav></header>
+<main id="main">
+
+<section class="d-hero">
+  <div class="d-pitch">
+    <h1>Видео не&nbsp;влезает в&nbsp;Discord?</h1>
+    <p>Сожмите его до&nbsp;10&nbsp;МБ одной кнопкой. Программа сама подберёт качество, Nitro не&nbsp;нужен, видео остаётся на&nbsp;вашем компьютере.</p>
+    <div class="buttons"><a class="button light win" href="https://github.com/hugokot/localvault-studio-releases/releases/download/v0.7.0/LocalVault-Studio_0.7.0_x64-setup.exe" data-get>Скачать бесплатно</a><button class="button light send" type="button" data-send>Отправить ссылку на компьютер</button><a class="button line" href="#check">Проверить свой файл</a></div>
+    <small class="win">Windows 10 и 11, 89 МБ. Сжатие под Discord входит в бесплатную версию.</small>
+    <small class="send">Программа работает на Windows 10 и 11. Перешлите ссылку себе и откройте её на компьютере.</small>
+  </div>
+  <div class="d-loop"><video src="../media/discord-loop.mp4" poster="../media/discord-loop.webp" width="1080" height="1190" muted loop playsinline preload="metadata" data-loop aria-label="Большой файл не проходит в щель «Discord, до 10 МБ». Пресс сжимает его с 98,7 до 8,6 МБ, и он проваливается внутрь"></video></div>
+</section>
+
+<section class="d-check" id="check">
+  <div class="text"><h2>Влезет ли ваше видео?</h2><p>Выберите файл, и страница посчитает результат по тем же правилам, что и программа. Видео никуда не отправляется: браузер читает только его вес и длину.</p></div>
+  <div>
+    <label class="d-drop" id="drop"><input type="file" id="file" accept="video/*,.mkv"><b>Выбрать видео</b><span class="win">или перетащите его сюда</span></label>
+    <div class="d-result" id="result" aria-live="polite" hidden><p class="sum" id="r1"></p><p id="r2"></p></div>
+  </div>
+</section>
+
+<section class="d-same">
+  <div class="text"><h2>98,7 МБ и&nbsp;8,6&nbsp;МБ. Найдите разницу</h2><p>Один и тот же кадр до и после сжатия. Потяните линию.</p></div>
+  <div class="d-pair" id="pair"><img src="../media/discord-now.webp" alt="Кадр после сжатия" width="1920" height="1080" loading="lazy"><img class="top" src="../media/discord-was.webp" alt="Кадр до сжатия" width="1920" height="1080" loading="lazy">
+    <span>До: 98,7 МБ</span><span>После: 8,6 МБ</span><input type="range" min="0" max="100" step="0.1" value="50" aria-label="Сравнить кадр до и после сжатия"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
+  <p class="note">Ролик 4K, 12 секунд. Программа уменьшила его до 1080p, сжатие на видеокарте RX 580 заняло 14 секунд.</p>
+</section>
+
+<section class="d-long">
+  <div class="text"><h2>Чем короче клип, тем он чётче</h2><p>В 10 МБ помещается ограниченное число деталей. Программа выбирает самое высокое разрешение, при котором картинка не рассыплется.</p><p>Видео длиннее? Обрежьте лишнее или разделите на части, это тоже бесплатно.</p></div>
+  <table><thead><tr><th scope="col">Длина клипа</th><th scope="col">Качество</th></tr></thead><tbody><tr><td>до 23 секунд</td><td><b>1080p</b><i style="width:100%"></i></td></tr><tr><td>до 48 секунд</td><td><b>720p</b><i style="width:67%"></i></td></tr><tr><td>до 1,5 минуты</td><td><b>540p</b><i style="width:50%"></i></td></tr><tr><td>до 2 мин 54 с</td><td><b>480p</b><i style="width:44%"></i></td></tr><tr><td>до 8 мин 40 с</td><td><b>360p</b><i style="width:33%"></i></td></tr></tbody></table>
+</section>
+
+<section class="d-how" id="how">
+  <h2>Как сжать видео для Discord</h2>
+  <ol>
+    <li><h3>Перетащите видео в окно</h3><p>Можно до трёх файлов сразу.</p><img src="../media/discord-step1.webp" alt="Файл ролик.mp4 на 98,7 МБ в окне программы" width="1340" height="310" loading="lazy"></li>
+    <li><h3>Выберите «Discord» справа</h3><p>Программа запомнит выбор.</p><img class="small" src="../media/discord-step2.webp" alt="Список пресетов: Соцсети, Архив, Свой, Discord, WhatsApp, Почта, Экран" width="790" height="425" loading="lazy"></li>
+    <li><h3>Нажмите «Сжать»</h3><p>Готовый файл появится рядом с исходным, исходный не изменится.</p><img src="../media/discord-step3.webp" alt="Результат: сэкономлено 90,1 МБ, было 98,7 МБ, стало 8,6 МБ" width="1220" height="275" loading="lazy"></li>
+  </ol>
+</section>
+
+<section class="d-install" id="install">
+  <div class="text"><h2>Windows покажет синее окно. Это ожидаемо</h2><p>Так система встречает программы без платного сертификата издателя, у нас его пока нет. Скачивайте программу только с этого сайта и сделайте два нажатия:</p>
+    <ol class="plain"><li>Нажмите «Подробнее»</li><li>Нажмите «Выполнить в любом случае»</li></ol></div>
+  <div class="d-smart" role="img" aria-label="Рисунок окна Windows: ссылка «Подробнее» отмечена цифрой 1, кнопка «Выполнить в любом случае» цифрой 2"><h3>Система Windows защитила ваш компьютер</h3><p>Фильтр SmartScreen в Microsoft Defender предотвратил запуск неопознанного приложения. <u>Подробнее</u><em>1</em></p><div><span class="go">Выполнить в любом случае<em>2</em></span><span>Не выполнять</span></div></div>
+</section>
+
+<section class="d-more">
+  <h2>А&nbsp;ещё внутри 36&nbsp;инструментов</h2>
+  <p>Убрать фон с фото, превратить голосовое в текст, сделать субтитры, обрезать, склеить, повернуть. Большая часть основных функций бесплатна, остальное открывает Pro: один платёж, без подписки.</p>
+  <a class="button line" href="../#tools">Посмотреть всё</a>
+</section>
+
+<section class="faq" id="faq">
+  <h2>Вопросы</h2>
+  <div>
+    <details><summary>Какой размер файла разрешает Discord?</summary><p>Без Nitro обычно до 10 МБ на файл. Программа сжимает с небольшим запасом, примерно до 9 МБ, чтобы файл точно прошёл.</p></details>
+    <details><summary>Качество станет хуже?</summary><p>У коротких клипов разницу трудно заметить. У длинных она будет видна: на каждую секунду остаётся меньше места, поэтому снижается разрешение. Точное число покажет проверка файла выше.</p></details>
+    <details><summary>Это правда бесплатно?</summary><p>Да. Бесплатная версия сжимает видео до 1080p, до трёх файлов за раз, без водяного знака. Ограничения по времени нет.</p></details>
+    <details><summary>Видео загружается на ваш сервер?</summary><p>Нет, у нас нет такого сервера. Сжимает ваш компьютер, поэтому это работает и без интернета.</p></details>
+    <details><summary>Подойдёт для Telegram и WhatsApp?</summary><p>Да, рядом с Discord есть готовые варианты для соцсетей, WhatsApp и почты.</p></details>
+  </div>
+</section>
+
+<section class="d-last"><h2>Пусть влезет</h2><div class="buttons"><a class="button light win" href="https://github.com/hugokot/localvault-studio-releases/releases/download/v0.7.0/LocalVault-Studio_0.7.0_x64-setup.exe" data-get>Скачать бесплатно</a><button class="button light send" type="button" data-send>Отправить ссылку на компьютер</button></div></section>
+</main>
+<footer class="foot"><p>LocalVault Studio 0.7.0</p><nav aria-label="Ссылки"><a href="../">Главная</a><a href="https://t.me/LocalVaultStudioBot">Бот и поддержка</a><a href="https://github.com/hugokot/localvault-studio-releases/releases/latest">Все версии</a></nav><p>Сайт не ставит cookie и не собирает статистику. Discord принадлежит Discord Inc., мы с ней не связаны.</p></footer>
+<script src="../discord.js"></script>
+</body>
+</html>
